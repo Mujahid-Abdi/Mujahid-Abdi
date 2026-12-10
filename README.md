@@ -129,22 +129,15 @@ const mujahid = {
 
 <div align="center">
 
-<img height="190" src="https://github-readme-stats.vercel.app/api?username=Mujahid-Abdi&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mujahid-Abdi&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" />
+
 
 <img src="https://streak-stats.demolab.com/?user=Mujahid-Abdi&theme=radical&hide_border=true" alt="GitHub Streak" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=Mujahid-Abdi&theme=radical&no-frame=true&row=1&column=7" alt="Trophies" />
+
 
 </div>
 
-## 📈 Contribution Activity
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mujahid-Abdi&theme=react-dark&hide_border=true&area=true&color=00F5A0&line=00D9F5&point=ffffff" alt="Contribution graph" />
-
-</div>
 
 ---
 
