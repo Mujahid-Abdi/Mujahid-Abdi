@@ -124,6 +124,11 @@ const mujahid = {
 > 💡 Edit this list: delete the tools you don't use and keep the ones you really do.
 
 ---
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mujahid-Abdi/Mujahid-Abdi/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mujahid-Abdi/Mujahid-Abdi/output/github-snake.svg" />
+  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/Mujahid-Abdi/Mujahid-Abdi/output/github-snake-dark.svg" />
+</picture>
 
 ## 📊 GitHub Stats
 
